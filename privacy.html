@@ -34,7 +34,7 @@ p,ul{margin:8px 0}ul{padding-left:22px}li{margin:5px 0}a{color:var(--ac)}.m{colo
 
 <h2>Cara file dikirim</h2>
 <p>File dikirim langsung antarperangkat melalui WiFi atau hotspot lokal, tanpa melewati server pengembang. Perangkat lain di jaringan yang sama dapat melihat nama perangkat Anda saat DropFile terbuka.</p>
-<p><b>Penting:</b> transfer lokal memakai HTTP dan tidak dienkripsi oleh DropFile. PIN, token, dan persetujuan penerima membantu membatasi akses pada fitur tertentu, tetapi tidak mengenkripsi isi file. Selama terbuka, DropFile PC menerima koneksi dari jaringan lokal tanpa PIN, sehingga perangkat lain di jaringan yang sama berpotensi mengakses clipboard PC atau file yang sedang menunggu dikirim. Gunakan hotspot langsung atau jaringan yang Anda percayai, jangan gunakan WiFi publik, dan tutup DropFile PC setelah selesai.</p>
+<p><b>Penting:</b> transfer lokal memakai HTTP dan tidak dienkripsi oleh DropFile. PIN, token, dan persetujuan penerima membantu membatasi akses pada fitur tertentu, tetapi tidak mengenkripsi isi file. Sejak versi 1.2.0, HP dan PC harus dihubungkan dengan PIN saat pertama kali. Setelah itu keduanya menyimpan kunci acak agar saling mengenali, dan izinnya bisa dihapus di Pengaturan → PC Link pada HP atau lewat ikon DropFile di dekat jam Windows. Karena transfer tidak dienkripsi, gunakan hotspot langsung atau jaringan yang Anda percayai dan hindari WiFi publik untuk file rahasia.</p>
 
 <h2>Izin Android</h2>
 <ul>
@@ -84,7 +84,7 @@ p,ul{margin:8px 0}ul{padding-left:22px}li{margin:5px 0}a{color:var(--ac)}.m{colo
 
 <h2>How files are sent</h2>
 <p>Files go directly between devices over local WiFi or a hotspot, without passing through a developer server. Other devices on the same network may see your device name while DropFile is open.</p>
-<p><b>Important:</b> local transfers use HTTP and are not encrypted by DropFile. PINs, tokens, and recipient approval help limit access to certain features, but do not encrypt file contents. While open, DropFile PC accepts local network connections without a PIN, so other devices on the same network could access the PC clipboard or files waiting to be sent. Use the direct hotspot or a network you trust, do not use public WiFi, and close DropFile PC when finished.</p>
+<p><b>Important:</b> local transfers use HTTP and are not encrypted by DropFile. PINs, tokens, and recipient approval help limit access to certain features, but do not encrypt file contents. Since version 1.2.0, a phone and PC must be connected with a PIN the first time. Both then keep a random key to recognize each other, and permission can be removed in Settings → PC Link on the phone or from the DropFile icon near the Windows clock. Because transfers are not encrypted, use the direct hotspot or a network you trust and avoid public WiFi for confidential files.</p>
 
 <h2>Android permissions</h2>
 <ul>
