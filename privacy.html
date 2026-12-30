@@ -20,14 +20,14 @@ p,ul{margin:8px 0}ul{padding-left:22px}li{margin:5px 0}a{color:var(--ac)}.m{colo
 
 <section id="id">
 <h1>Kebijakan Privasi DropFile</h1>
-<p class="m">Berlaku sejak 23 Desember 2026 · Aplikasi Android (com.dropfile.app) dan DropFile PC untuk Windows</p>
+<p class="m">Berlaku sejak 30 Desember 2026 · Aplikasi Android (com.dropfile.app) dan DropFile PC untuk Windows</p>
 <p><b>Ringkasnya:</b> pengembang DropFile tidak mengumpulkan, menerima, atau menjual data Anda. DropFile tidak memerlukan akun, tidak menampilkan iklan, dan tidak memakai alat analitik atau pelacak.</p>
 
 <h2>Data yang diproses di perangkat Anda</h2>
 <ul>
 <li><b>File dan folder:</b> dibaca, ditampilkan, diubah, dihapus, atau dikirim untuk menjalankan fitur yang Anda gunakan.</li>
 <li><b>Catatan dan pengaturan:</b> disimpan di penyimpanan aplikasi, termasuk daftar file terbaru dan PC terakhir yang terhubung.</li>
-<li><b>Clipboard:</b> saat HP terhubung ke PC dan fitur Clipboard bersama aktif, teks atau file yang disalin dapat dikirim di antara keduanya. Fitur ini aktif secara bawaan dan bisa dimatikan di Pengaturan → PC Link. Matikan sebelum menyalin kata sandi atau data rahasia.</li>
+<li><b>Clipboard:</b> saat HP terhubung ke PC dan fitur Clipboard bersama aktif, teks atau file yang disalin dapat dikirim di antara keduanya. Fitur ini aktif secara bawaan dan bisa dimatikan di Pengaturan → PC Link. Matikan sebelum menyalin kata sandi atau data rahasia. Jika beberapa HP diizinkan di satu PC, fitur ini hanya aktif otomatis untuk HP pertama. Untuk HP lain, nyalakan sendiri di DropFile PC → Kelola HP.</li>
 <li><b>Daftar aplikasi terpasang:</b> dibaca untuk menu Start, taskbar, dan pilihan berbagi. Daftar ini tidak dikirim ke pengembang.</li>
 <li><b>Informasi jaringan dan nama perangkat:</b> dipakai agar perangkat bisa saling menemukan dan terhubung di jaringan lokal.</li>
 </ul>
@@ -36,10 +36,21 @@ p,ul{margin:8px 0}ul{padding-left:22px}li{margin:5px 0}a{color:var(--ac)}.m{colo
 <p>File dikirim langsung antarperangkat melalui WiFi atau hotspot lokal, tanpa melewati server pengembang. Perangkat lain di jaringan yang sama dapat melihat nama perangkat Anda saat DropFile terbuka.</p>
 <p><b>Penting:</b> transfer lokal memakai HTTP dan tidak dienkripsi oleh DropFile. PIN, token, dan persetujuan penerima membantu membatasi akses pada fitur tertentu, tetapi tidak mengenkripsi isi file. Sejak versi 1.2.0, HP dan PC harus dihubungkan dengan PIN saat pertama kali. Setelah itu keduanya menyimpan kunci acak agar saling mengenali, dan izinnya bisa dihapus di Pengaturan → PC Link pada HP atau lewat ikon DropFile di dekat jam Windows. Karena transfer tidak dienkripsi, gunakan hotspot langsung atau jaringan yang Anda percayai dan hindari WiFi publik untuk file rahasia.</p>
 
+<h2>Siapa yang bisa membuka file Anda</h2>
+<ul>
+<li><b>PC yang Anda hubungkan dengan PIN</b> bisa melihat, menyalin, menambah, mengganti nama, dan menghapus file di penyimpanan HP selama terhubung. Hubungkan hanya PC yang Anda percayai.</li>
+<li><b>Browser PC yang memakai PIN Web Receiver</b> bisa melihat, mengunduh, dan menambah file di penyimpanan HP selama DropFile berjalan.</li>
+<li><b>HP lain</b> hanya bisa mengirim file setelah Anda menekan Terima. HP itu tidak bisa membuka isi HP Anda.</li>
+<li>Izin bisa dicabut kapan saja: di HP lewat Pengaturan → PC Link → Hapus izin, dan di PC lewat Kelola HP → Lupakan HP ini.</li>
+</ul>
+
+<h2>Pemeriksaan versi baru</h2>
+<p>Sejak versi 1.2.0 dari adsapps.my.id, DropFile memeriksa versi baru lewat internet saat dibuka, dengan membaca satu file kecil dari adsapps.my.id. DropFile tidak menyertakan nama, daftar file, catatan, atau pengenal perangkat dalam permintaan itu. Seperti saat membuka situs web, alamat IP Anda terlihat oleh GitHub yang meng-host situs tersebut. File update hanya diunduh jika Anda menekan Download. DropFile yang dipasang dari Play Store tidak melakukan pemeriksaan otomatis ini.</p>
+
 <h2>Izin Android</h2>
 <ul>
 <li><b>Akses semua file:</b> untuk File Explorer, serta mengirim dan menyimpan file yang Anda pilih atau buka lewat perangkat yang Anda hubungkan.</li>
-<li><b>WiFi, jaringan, dan internet:</b> untuk membuat hotspot lokal, menemukan perangkat, dan mentransfer file.</li>
+<li><b>WiFi, jaringan, dan internet:</b> untuk membuat hotspot lokal, menemukan perangkat, mentransfer file, dan memeriksa versi baru.</li>
 <li><b>Perangkat di sekitar (Android 13+) atau lokasi (Android 12 ke bawah):</b> diwajibkan Android untuk membuat hotspot lokal. DropFile tidak menentukan atau menyimpan lokasi Anda.</li>
 <li><b>Notifikasi dan layanan latar belakang:</b> untuk menampilkan dan menjaga transfer tetap berjalan.</li>
 </ul>
@@ -57,7 +68,7 @@ p,ul{margin:8px 0}ul{padding-left:22px}li{margin:5px 0}a{color:var(--ac)}.m{colo
 <ul>
 <li>Hapus catatan langsung di aplikasi, atau hapus data aplikasi lewat pengaturan Android. Mencopot DropFile dari HP menghapus data internalnya.</li>
 <li>File yang diterima atau diekspor tetap ada sampai Anda menghapusnya, umumnya di Download/DropFile atau Documents/DropFile.</li>
-<li>DropFile PC menyimpan pengaturan di komputer, dan Windows dapat menyimpan nama serta kata sandi hotspot yang pernah dihubungkan. Profil WiFi itu bisa dihapus di pengaturan Windows.</li>
+<li>DropFile PC menyimpan pengaturan serta nama dan kunci HP yang diizinkan di komputer, dan Windows dapat menyimpan nama serta kata sandi hotspot yang pernah dihubungkan. Profil WiFi itu bisa dihapus di pengaturan Windows.</li>
 <li>Salinan di cadangan Google atau perangkat penerima harus dihapus di tempat masing-masing.</li>
 </ul>
 
@@ -65,19 +76,19 @@ p,ul{margin:8px 0}ul{padding-left:22px}li{margin:5px 0}a{color:var(--ac)}.m{colo
 <p>DropFile adalah alat umum yang tidak ditujukan khusus untuk anak-anak, dan pengembang tidak mengumpulkan data pribadi melalui aplikasi ini dari siapa pun.</p>
 
 <h2>Perubahan dan kontak</h2>
-<p>Jika kebijakan ini berubah, versi baru dan tanggal berlakunya dimuat di halaman ini. Pertanyaan dapat dikirim melalui tab Issues di repositori GitHub DropFile. Issues bersifat publik, jadi jangan menuliskan data pribadi di sana.</p>
+<p>Jika kebijakan ini berubah, versi baru dan tanggal berlakunya dimuat di halaman ini. Pertanyaan dapat dikirim lewat <a href="https://adsapps.my.id/kontak/">halaman Kontak</a> atau tab Issues di repositori GitHub DropFile. Issues bersifat publik, jadi jangan menuliskan data pribadi di sana.</p>
 </section>
 
 <section id="en" lang="en">
 <h1>DropFile Privacy Policy</h1>
-<p class="m">Effective December 23, 2026 · Android app (com.dropfile.app) and DropFile PC for Windows</p>
+<p class="m">Effective December 30, 2026 · Android app (com.dropfile.app) and DropFile PC for Windows</p>
 <p><b>In short:</b> the DropFile developer does not collect, receive, or sell your data. DropFile requires no account, shows no ads, and uses no analytics or trackers.</p>
 
 <h2>Data processed on your devices</h2>
 <ul>
 <li><b>Files and folders:</b> read, displayed, changed, deleted, or sent to provide the features you use.</li>
 <li><b>Notes and settings:</b> kept in app storage, including recent files and the last connected PC.</li>
-<li><b>Clipboard:</b> while the phone is connected to a PC and Shared clipboard is on, copied text or files may be sent between them. It is on by default and can be turned off in Settings → PC Link. Turn it off before copying passwords or confidential data.</li>
+<li><b>Clipboard:</b> while the phone is connected to a PC and Shared clipboard is on, copied text or files may be sent between them. It is on by default and can be turned off in Settings → PC Link. Turn it off before copying passwords or confidential data. If several phones are allowed on one PC, it is on automatically only for the first phone. For other phones, turn it on yourself in DropFile PC → Manage phones.</li>
 <li><b>Installed apps:</b> read for the Start menu, taskbar, and sharing options. The list is not sent to the developer.</li>
 <li><b>Network information and device name:</b> used so devices can find and connect to each other on the local network.</li>
 </ul>
@@ -86,10 +97,21 @@ p,ul{margin:8px 0}ul{padding-left:22px}li{margin:5px 0}a{color:var(--ac)}.m{colo
 <p>Files go directly between devices over local WiFi or a hotspot, without passing through a developer server. Other devices on the same network may see your device name while DropFile is open.</p>
 <p><b>Important:</b> local transfers use HTTP and are not encrypted by DropFile. PINs, tokens, and recipient approval help limit access to certain features, but do not encrypt file contents. Since version 1.2.0, a phone and PC must be connected with a PIN the first time. Both then keep a random key to recognize each other, and permission can be removed in Settings → PC Link on the phone or from the DropFile icon near the Windows clock. Because transfers are not encrypted, use the direct hotspot or a network you trust and avoid public WiFi for confidential files.</p>
 
+<h2>Who can open your files</h2>
+<ul>
+<li><b>A PC you connect with a PIN</b> can view, copy, add, rename, and delete files in the phone's storage while connected. Only connect PCs you trust.</li>
+<li><b>A PC browser using the Web Receiver PIN</b> can view, download, and add files in the phone's storage while DropFile is running.</li>
+<li><b>Other phones</b> can only send you files after you tap Accept. They cannot open the contents of your phone.</li>
+<li>You can withdraw permission at any time: on the phone in Settings → PC Link → Remove, and on the PC in Manage phones → Forget this phone.</li>
+</ul>
+
+<h2>Checking for new versions</h2>
+<p>Since version 1.2.0 from adsapps.my.id, DropFile checks for a new version over the internet when it opens, by reading one small file from adsapps.my.id. DropFile does not include your name, file list, notes, or a device identifier in that request. As with visiting any website, your IP address is visible to GitHub, which hosts the site. The update file is downloaded only if you press Download. A copy installed from the Play Store does not make this automatic check.</p>
+
 <h2>Android permissions</h2>
 <ul>
 <li><b>All files access:</b> for File Explorer, and for sending and saving files you select or open through a device you connect.</li>
-<li><b>WiFi, network, and internet:</b> to create a local hotspot, find devices, and transfer files.</li>
+<li><b>WiFi, network, and internet:</b> to create a local hotspot, find devices, transfer files, and check for new versions.</li>
 <li><b>Nearby devices (Android 13+) or location (Android 12 and below):</b> required by Android to create a local hotspot. DropFile does not determine or store your location.</li>
 <li><b>Notifications and background service:</b> to show transfers and keep them running.</li>
 </ul>
@@ -107,7 +129,7 @@ p,ul{margin:8px 0}ul{padding-left:22px}li{margin:5px 0}a{color:var(--ac)}.m{colo
 <ul>
 <li>Delete notes in the app, or clear app data in Android settings. Uninstalling DropFile from the phone removes its internal data.</li>
 <li>Received or exported files remain until you delete them, usually in Download/DropFile or Documents/DropFile.</li>
-<li>DropFile PC keeps its settings on the computer, and Windows may keep the name and password of hotspots you joined. You can remove those WiFi profiles in Windows settings.</li>
+<li>DropFile PC keeps its settings and the names and keys of allowed phones on the computer, and Windows may keep the name and password of hotspots you joined. You can remove those WiFi profiles in Windows settings.</li>
 <li>Copies in Google backups or on receiving devices must be deleted there.</li>
 </ul>
 
@@ -115,6 +137,6 @@ p,ul{margin:8px 0}ul{padding-left:22px}li{margin:5px 0}a{color:var(--ac)}.m{colo
 <p>DropFile is a general-purpose tool not directed specifically at children, and the developer does not collect personal data from anyone through the app.</p>
 
 <h2>Changes and contact</h2>
-<p>If this policy changes, the new version and its effective date will be posted here. Questions can be sent through the Issues tab of the DropFile GitHub repository. Issues are public, so please do not post personal data there.</p>
+<p>If this policy changes, the new version and its effective date will be posted here. Questions can be sent through the <a href="https://adsapps.my.id/kontak/">Contact page</a> or the Issues tab of the DropFile GitHub repository. Issues are public, so please do not post personal data there.</p>
 </section>
 </main></body></html>
